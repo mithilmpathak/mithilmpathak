@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 210" role="img" aria-labelledby="t d">
+<title id="t">Languages in my public repositories</title><desc id="d">Python 66%, C++ 23%, LaTeX 4%, CSS 3%, Other 3%.</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}</style>
+<rect x=".5" y=".5" width="879" height="209" rx="10" fill="#f1f5f7" stroke="#d3dde3"/>
+<text x="44" y="49" font-size="21" font-weight="700" fill="#13212c">Languages</text>
+<text x="836" y="49" font-size="15" text-anchor="end" fill="#4b6070">29,129 lines of code in 11 public repos</text>
+<clipPath id="c"><rect x="44" y="70" width="792" height="18" rx="4"/></clipPath>
+<g clip-path="url(#c)">
+<rect x="44.0" y="70" width="520.5" height="18" fill="#2a78d6"/>
+<rect x="566.5" y="70" width="181.2" height="18" fill="#eb6834"/>
+<rect x="749.7" y="70" width="33.1" height="18" fill="#1baf7a"/>
+<rect x="784.8" y="70" width="23.2" height="18" fill="#eda100"/>
+<rect x="810.0" y="70" width="26.0" height="18" fill="#8397a5"/>
+</g>
+<circle cx="50.0" cy="119" r="6" fill="#2a78d6"/>
+<text x="64.0" y="124" font-size="16" fill="#13212c">Python</text>
+<text x="44.0" y="158" font-size="26" font-weight="700" fill="#13212c">66%</text>
+<text x="44.0" y="181" font-size="14" fill="#4b6070">7 repos</text>
+<circle cx="208.4" cy="119" r="6" fill="#eb6834"/>
+<text x="222.4" y="124" font-size="16" fill="#13212c">C++</text>
+<text x="202.4" y="158" font-size="26" font-weight="700" fill="#13212c">23%</text>
+<text x="202.4" y="181" font-size="14" fill="#4b6070">3 repos</text>
+<circle cx="366.8" cy="119" r="6" fill="#1baf7a"/>
+<text x="380.8" y="124" font-size="16" fill="#13212c">LaTeX</text>
+<text x="360.8" y="158" font-size="26" font-weight="700" fill="#13212c">4%</text>
+<text x="360.8" y="181" font-size="14" fill="#4b6070">2 repos</text>
+<circle cx="525.2" cy="119" r="6" fill="#eda100"/>
+<text x="539.2" y="124" font-size="16" fill="#13212c">CSS</text>
+<text x="519.2" y="158" font-size="26" font-weight="700" fill="#13212c">3%</text>
+<text x="519.2" y="181" font-size="14" fill="#4b6070">3 repos</text>
+<circle cx="683.6" cy="119" r="6" fill="#8397a5"/>
+<text x="697.6" y="124" font-size="16" fill="#13212c">Other</text>
+<text x="677.6" y="158" font-size="26" font-weight="700" fill="#13212c">3%</text>
+<text x="677.6" y="181" font-size="14" fill="#4b6070">HTML, Shell, JavaScript</text>
+</svg>
